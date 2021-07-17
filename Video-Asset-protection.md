@@ -29,7 +29,7 @@ TLS provides a layer of security, but it can be compromised via [MITM](https://m
   * Will require client side modification, specifically to the player
   * Will need to implement secure storage and transport of key
 
-Ideally a combination of both will give a very high confidence security.
+Ideally a combination of both will give a high degree of security.
 
 #### Caveats
 * AES decryption would run on software on the client, I suspect battery life will take a hit, probably a minor percentage
