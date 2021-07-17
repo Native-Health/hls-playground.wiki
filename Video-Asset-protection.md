@@ -1,6 +1,6 @@
 ### [AES 128 Encryption](https://docs.aws.amazon.com/mediaconvert/latest/ug/using-encryption.html)
 
-AES encryption of HLS streams serves the purpose of in rest and in transit protection.
+[AES encryption](https://foliovision.com/player/securing-your-video/mediaconvert-encrypted-hls-guide) of HLS streams serves the purpose of in rest and in transit protection.
 
 The basic steps are:
 #### At rest
@@ -19,7 +19,8 @@ By default, HLS playlist [holds a reference](https://github.com/Native-Health/hl
 TLS provides a layer of security, but it can be compromised via [MITM](https://mitmproxy.org/) attacks.
 
 #### Solutions
-* **SSL pinning**
+* **[SSL pinning](https://zhangqichuan.medium.com/explain-ssl-pinning-with-simple-codes-eaee95b70507)**
+  * 
   * Will require client side modifications
   * Will improve overall security of client-server interactions
 
