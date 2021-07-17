@@ -1,6 +1,6 @@
 ### [AES 128 Encryption](https://docs.aws.amazon.com/mediaconvert/latest/ug/using-encryption.html)
 
-[AES encryption](https://foliovision.com/player/securing-your-video/mediaconvert-encrypted-hls-guide) of HLS streams serves the purpose of in rest and in transit protection.
+AES encryption of HLS streams serves the purpose of in rest and in transit protection.
 
 The basic steps are:
 #### At rest
@@ -11,6 +11,8 @@ The basic steps are:
 #### In transit
 * In transit the encrypted chunks are transmitted
 * The client receives the encrypted chunks and consumes them after decrypting
+
+### [AES encryption on AWS MediaConvert](https://foliovision.com/player/securing-your-video/mediaconvert-encrypted-hls-guide)
 
 ### Key Security
 The linchpin in this process is ensuring security of the encryption key.
@@ -28,7 +30,6 @@ TLS provides a layer of security, but it can be compromised via [MITM](https://m
   * Will need to implement secure storage and transport of key
 
 Ideally a combination of both will give a very high confidence security.
-
 
 #### Caveats
 * AES decryption would run on software on the client, I suspect battery life will take a hit, probably a minor percentage
