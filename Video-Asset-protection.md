@@ -20,7 +20,6 @@ TLS provides a layer of security, but it can be compromised via [MITM](https://m
 
 #### Solutions
 * **[SSL pinning](https://zhangqichuan.medium.com/explain-ssl-pinning-with-simple-codes-eaee95b70507)**
-  * 
   * Will require client side modifications
   * Will improve overall security of client-server interactions
 
@@ -31,6 +30,6 @@ TLS provides a layer of security, but it can be compromised via [MITM](https://m
 Ideally a combination of both will give a very high confidence security.
 
 
-#### Unverified
+#### Caveats
 * AES decryption would run on software on the client, I suspect battery life will take a hit, probably a minor percentage
 * A proper hardware DRM implementation like [Widevine L1](https://www.xda-developers.com/check-widevine-drm-status-android/)/Fariplay would prove to be most efficient
